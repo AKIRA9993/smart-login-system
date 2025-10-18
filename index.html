@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link rel="icon" href="https://i.pinimg.com/736x/8c/de/f5/8cdef57cbd25a81d5acecdab5b5523c5.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+        <!-- Login Page -->
+    <div class="container">
+        <div class="login-card">
+            <h1 class="login-title">Smart Login<br>System</h1>
+            
+            <div id="msg"></div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <input type="password" placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="login-btn">Login</button>
+
+                <div class="signup-link">
+                    <p>Don't have an account? <a onclick="switchToSignup()">Sign Up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Container for Sign Up and Welcome Pages -->
+    <div id="pagesContainer"></div>
+
+    <!-- JS links -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
